@@ -1,6 +1,6 @@
 START WITH FFMPEGtools.bat
 
-Download the app from releases - small button on the right side of the main page of THIS repository
+Download the app from releases - https://github.com/SlendyCandy/FFMPEGTools/releases/
 
 
 
@@ -11,4 +11,4 @@ Download the app from releases - small button on the right side of the main page
 
 
 
-Скачивай из релизов архивом - маленькая кнопка на правой части главной страницы ЭТОГО репозитория.
+Скачивай из релизов архивом - https://github.com/SlendyCandy/FFMPEGTools/releases/
